@@ -1,4 +1,4 @@
-# powerbi-sales-analysis
+# Powerbi-Sales-Analysis
 
 ## Project Overview
 
